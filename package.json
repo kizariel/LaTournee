@@ -1,0 +1,15 @@
+{
+    "name": "la-tournee",
+    "version": "1.0.0",
+    "private": true,
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "@tailwindcss/cli": "^4.3.5",
+        "dotenv": "^16.4.7",
+        "express": "^4.21.2",
+        "tailwindcss": "^4.3.5"
+    }
+}
