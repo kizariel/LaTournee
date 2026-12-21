@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Tailwind</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-fond text-texte font-texte min-h-screen p-8">
+    <main class="mx-auto max-w-xl rounded-xl border border-bordure bg-surface p-6">
+        <h1 class="font-titre text-3xl text-primaire">Test Tailwind</h1>
+        <p class="mt-2 text-texte-secondaire">Si les couleurs s’affichent, le thème fonctionne.</p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+            <span class="rounded bg-primaire px-3 py-1 text-white">primaire</span>
+            <span class="rounded bg-primaire-fonce px-3 py-1 text-white">primaire-fonce</span>
+            <span class="rounded bg-secondaire px-3 py-1 text-texte">secondaire</span>
+            <span class="rounded bg-succes px-3 py-1 text-white">succes</span>
+            <span class="rounded bg-erreur px-3 py-1 text-white">erreur</span>
+        </div>
+
+        <button class="mt-6 rounded bg-primaire px-4 py-2 text-white">Bouton</button>
+    </main>
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>

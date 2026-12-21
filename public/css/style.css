@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primaire: #b91c1c;
+    --color-primaire-fonce: #7f1d1d;
+    --color-secondaire: #fef3c7;
+    --color-fond: #fffbf5;
+    --color-surface: #ffffff;
+    --color-texte: #1f2937;
+    --color-texte-secondaire: #4b5563;
+    --color-bordure: #b45309;
+    --color-succes: #15803d;
+    --color-erreur: #991b1b;
+
+    --font-titre: system-ui, "Segoe UI", Roboto, sans-serif;
+    --font-texte: system-ui, "Segoe UI", Roboto, sans-serif;
+}
