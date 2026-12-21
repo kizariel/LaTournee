@@ -1,12 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Liste — La tournée</title>
-    <link rel="stylesheet" href="/css/style.css">
-</head>
-<body class="bg-fond text-texte font-texte">
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="bg-fond text-texte font-texte">
     <script type="module" src="/js/list.js"></script>
-</body>
+    <main>
+      <h1>Liste de cadeaux</h1>
+
+      <!-- Identité et sagesse de l'enfant -->
+      <section id="infos-enfant">
+        <div id="nom-enfant">Nom - Prénom</div>
+        <div id="sagesse-enfant">% Sage</div>
+      </section>
+
+      <!-- Grille des cartes cadeaux -->
+      <section id="liste-cadeaux">
+        <article class="carte-cadeau">
+          <h2>Cadeau 1</h2>
+          <p>Description du cadeau</p>
+          <button type="button">Sélectionner</button>
+        </article>
+
+        <article class="carte-cadeau">
+          <h2>Cadeau 2</h2>
+          <p>Description du cadeau</p>
+          <button type="button">Sélectionner</button>
+        </article>
+
+        <article class="carte-cadeau">
+          <h2>Cadeau 3</h2>
+          <p>Description du cadeau</p>
+          <button type="button">Sélectionner</button>
+        </article>
+      </section>
+    </main>
+  </body>
 </html>
