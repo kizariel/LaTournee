@@ -8,68 +8,235 @@
   </head>
   <body class="bg-secondaire text-texte font-titre">
     <script type="module" src="/js/list.js"></script>
-   <main class="max-w-4xl mx-auto p-4">
+     <main class="max-w-4xl mx-auto p-4">
       <!-- 2. Titre -->
       <section id="Titre-de-la-page" class="my-8 text-center">
-        <h1 class="font-serif text-4xl font-bold text-primaire">🎁 Liste de cadeaux de Noël</h1>
-        <p class="mt-2 text-texte-secondaire">Sélectionnez les cadeaux pour la tournée du Père Noël</p>
+        <h1 class="font-serif text-4xl font-bold text-primaire">
+          🎁 Liste de cadeaux de Noël
+        </h1>
+        <p class="mt-2 text-texte-secondaire">
+          Sélectionnez les cadeaux pour la tournée du Père Noël
+        </p>
       </section>
 
       <!-- 3. Fiche de l'enfant -->
-      <section id="infos-enfant" class="flex flex-wrap items-center justify-between gap-6 rounded-xl border border-bordure/20 bg-surface p-5 shadow">
+      <section
+        id="infos-enfant"
+        class="flex flex-wrap items-center justify-between gap-6 rounded-xl border border-bordure/20 bg-surface p-5 shadow"
+      >
         <div class="flex items-center gap-4">
-          <span class="rounded-lg bg-secondaire p-3 text-5xl" aria-hidden="true">🧒</span>
+          <span class="rounded-lg bg-secondaire p-3 text-5xl" aria-hidden="true"
+            >😈</span
+          >
           <div>
             <h2 id="nom-enfant" class="text-xl font-bold">Lucas Bernard</h2>
             <p class="text-sm text-texte-secondaire">8 ans</p>
-            <p class="text-sm text-texte-secondaire">Orléans • Tournée Centre-Val de Loire</p>
+            <p class="text-sm text-texte-secondaire">
+              Orléans • Tournée Centre-Val de Loire
+            </p>
           </div>
         </div>
         <div id="sagesse-enfant" class="w-full md:w-96">
-          <p class="text-lg font-bold text-succes"><span id="pourcentage-sagesse">92 %</span> Sage</p>
+          <p class="text-lg font-bold text-erreur">
+            <span id="pourcentage-sagesse">8 %</span> Sage
+          </p>
           <div class="h-3 rounded-full bg-secondaire">
-            <div id="barre-sagesse" class="h-3 w-[92%] rounded-full bg-linear-to-r from-amber-500 to-succes"></div>
+            <div
+              id="barre-sagesse"
+              class="h-3 w-[8%] rounded-full bg-linear-to-r from-amber-500 to-succes"
+            ></div>
           </div>
-          <p class="mt-2 text-right text-xs text-bordure">Accès aux cadeaux Étoile et Légende débloqués</p>
+          <p class="mt-2 text-right text-xs text-bordure">
+            Sois plus sage pour débloquer d'autres cadeaux !
+          </p>
         </div>
       </section>
 
       <!-- 4. Les cartes cadeaux -->
       <section id="liste-cadeaux" class="mt-8 grid gap-5 md:grid-cols-3">
-        <!-- Carte sélectionnée : bordure rouge et bouton plein -->
-        <article class="carte-cadeau flex flex-col rounded-xl border-2 border-primaire bg-surface p-4 shadow">
-          <p class="self-start rounded-full bg-succes/10 px-2 py-1 text-xs text-succes">Disponible • 85% sagesse requis</p>
-          <div class="my-3 rounded-lg bg-fond py-8 text-center text-6xl" aria-hidden="true">🚂</div>
+                <article
+          class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow"
+        >
+          <p
+            class="self-start rounded-full bg-erreur/10 px-2 py-1 text-xs text-erreur"
+          >
+            Indisponible • 50% sagesse requis
+          </p>
+          <div
+            class="my-3 rounded-lg bg-fond py-8 text-center text-6xl"
+            aria-hidden="true"
+          >
+            🚂
+          </div>
           <h2 class="font-bold">Train en bois traditionnel</h2>
           <p class="text-amber-500" aria-label="5 étoiles sur 5">★★★★★</p>
-          <p class="mb-4 text-sm text-texte-secondaire">Circuit de 40 pièces en hêtre naturel, locomotive magnétique et wagons.</p>
-          <button type="button" aria-pressed="true" class="mt-auto rounded-lg bg-primaire py-2 font-bold text-white">✓ Sélectionné</button>
+          <p class="mb-4 text-sm text-texte-secondaire">
+            Circuit de 40 pièces en hêtre naturel, locomotive magnétique et
+            wagons.
+          </p>
+          <button
+            type="button"
+            disabled
+            class="mt-auto rounded-lg border-2 border-bordure/20 bg-fond py-2 font-bold text-texte-secondaire opacity-50"
+          >
+            🔒 Verrouillé
+          </button>
         </article>
 
-        <article class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow">
-          <p class="self-start rounded-full bg-succes/10 px-2 py-1 text-xs text-succes">Disponible • 90% sagesse requis</p>
-          <div class="my-3 rounded-lg bg-fond py-8 text-center text-6xl" aria-hidden="true">🔭</div>
+        <article
+          class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow"
+        >
+          <p
+            class="self-start rounded-full bg-erreur/10 px-2 py-1 text-xs text-erreur"
+          >
+            Indisponible • 65% sagesse requis
+          </p>
+          <div
+            class="my-3 rounded-lg bg-fond py-8 text-center text-6xl"
+            aria-hidden="true"
+          >
+            🔭
+          </div>
           <h2 class="font-bold">Télescope de petit astronome</h2>
           <p class="text-amber-500" aria-label="5 étoiles sur 5">★★★★★</p>
-          <p class="mb-4 text-sm text-texte-secondaire">Grossissement 50x, trépied en aluminium et carte des constellations.</p>
-          <button type="button" aria-pressed="false" class="mt-auto rounded-lg border-2 border-amber-500 bg-fond py-2 font-bold text-primaire">Sélectionner</button>
+          <p class="mb-4 text-sm text-texte-secondaire">
+            Grossissement 50x, trépied en aluminium et carte des constellations.
+          </p>
+          <button
+            type="button"
+            disabled
+            class="mt-auto rounded-lg border-2 border-bordure/20 bg-fond py-2 font-bold text-texte-secondaire opacity-50"
+          >
+            🔒 Verrouillé
+          </button>
         </article>
 
-        <article class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow">
-          <p class="self-start rounded-full bg-succes/10 px-2 py-1 text-xs text-succes">Disponible • 70% sagesse requis</p>
-          <div class="my-3 rounded-lg bg-fond py-8 text-center text-6xl" aria-hidden="true">🧱</div>
+        <article
+          class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow"
+        >
+          <p
+            class="self-start rounded-full bg-erreur/10 px-2 py-1 text-xs text-erreur"
+          >
+            Indisponible • 70% sagesse requis
+          </p>
+          <div
+            class="my-3 rounded-lg bg-fond py-8 text-center text-6xl"
+            aria-hidden="true"
+          >
+            🧱
+          </div>
           <h2 class="font-bold">Boîte de briques de construction XXL</h2>
           <p class="text-amber-500" aria-label="4 étoiles sur 5">★★★★☆</p>
-          <p class="mb-4 text-sm text-texte-secondaire">750 briques colorées avec guide de création et bac de rangement.</p>
-          <button type="button" aria-pressed="false" class="mt-auto rounded-lg border-2 border-amber-500 bg-fond py-2 font-bold text-primaire">Sélectionner</button>
+          <p class="mb-4 text-sm text-texte-secondaire">
+            750 briques colorées avec guide de création et bac de rangement.
+          </p>
+          <button
+            type="button"
+            disabled
+            class="mt-auto rounded-lg border-2 border-bordure/20 bg-fond py-2 font-bold text-texte-secondaire opacity-50"
+          >
+            🔒 Verrouillé
+          </button>
         </article>
+
+        <article
+        class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow"
+      >
+        <p
+          class="self-start rounded-full bg-succes/10 px-2 py-1 text-xs text-succes"
+        >
+          Disponible • 2% sagesse requis
+        </p>
+        <div
+          class="my-3 rounded-lg bg-fond py-8 text-center text-6xl"
+          aria-hidden="true"
+        >
+          🍊
+        </div>
+        <h2 class="font-bold">Une orange</h2>
+        <p class="text-amber-500" aria-label="1 étoile sur 5">★☆☆☆☆</p>
+        <p class="mb-4 text-sm text-texte-secondaire">
+          Une belle orange bien juteuse.
+        </p>
+        <button
+          type="button"
+          aria-pressed="false"
+          class="mt-auto rounded-lg border-2 border-amber-500 bg-fond py-2 font-bold text-primaire"
+        >
+          Sélectionner
+        </button>
+      </article>
+
+      <article
+        class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow"
+      >
+        <p
+          class="self-start rounded-full bg-erreur/10 px-2 py-1 text-xs text-erreur"
+        >
+          Indisponible • 99% sagesse requis
+        </p>
+        <div
+          class="my-3 rounded-lg bg-fond py-8 text-center text-6xl"
+          aria-hidden="true"
+        >
+          🚀
+        </div>
+        <h2 class="font-bold">Un voyage sur la Lune</h2>
+        <p class="text-amber-500" aria-label="5 étoiles sur 5">★★★★★</p>
+        <p class="mb-4 text-sm text-texte-secondaire">
+          Un aller-retour en fusée pour marcher sur la Lune.
+        </p>
+        <button
+            type="button"
+            disabled
+            class="mt-auto rounded-lg border-2 border-bordure/20 bg-fond py-2 font-bold text-texte-secondaire opacity-50"
+          >
+            🔒 Verrouillé
+          </button>
+      </article>
+
+      <article
+        class="carte-cadeau flex flex-col rounded-xl border border-bordure/20 bg-surface p-4 shadow"
+      >
+        <p
+          class="self-start rounded-full bg-succes/10 px-2 py-1 text-xs text-succes"
+        >
+          Disponible • 0% sagesse requis
+        </p>
+        <div
+          class="my-3 rounded-lg bg-fond py-8 text-center text-6xl"
+          aria-hidden="true"
+        >
+          📦
+        </div>
+        <h2 class="font-bold">Une boîte d'allumettes vide</h2>
+        <p class="text-amber-500" aria-label="0 étoile sur 5">☆☆☆☆☆</p>
+        <p class="mb-4 text-sm text-texte-secondaire">
+          Une petite boîte vide, pour ranger ses trésors.
+        </p>
+        <button
+          type="button"
+          aria-pressed="false"
+          class="mt-auto rounded-lg border-2 border-amber-500 bg-fond py-2 font-bold text-primaire"
+        >
+          Sélectionner
+        </button>
+      </article>
       </section>
 
       <!-- 5. Barre qui reste en bas de l'écran -->
-      <aside class="sticky bottom-4 mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-bordure/20 bg-surface p-4 shadow-lg">
-        <p id="recap-selection" class="font-bold">1 cadeau sélectionné • Lucas Bernard</p>
-        <a href="/form.html" class="rounded-lg bg-primaire px-4 py-2 font-bold text-white">Continuer vers le formulaire d'envoi →</a>
+      <aside
+        class="sticky bottom-4 mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-bordure/20 bg-surface p-4 shadow-lg"
+      >
+        <p id="recap-selection" class="font-bold">
+          0 cadeau sélectionné • Lucas Bernard
+        </p>
+        <a
+          href="/form.html"
+          class="rounded-lg bg-primaire px-4 py-2 font-bold text-white"
+          >Continuer vers le formulaire d'envoi →</a
+        >
       </aside>
-      </main>
+    </main>
   </body>
 </html>
