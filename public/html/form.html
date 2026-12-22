@@ -3,10 +3,340 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Demande — La tournée</title>
     <link rel="stylesheet" href="/css/style.css">
 </head>
-<body class="bg-fond text-texte font-texte">
+   <body class="min-h-screen bg-linear-to-br from-green-950 via-emerald-950 to-green-900 flex items-center justify-center px-4 py-12">
+
+    <main class="w-full max-w-2xl">
+
+        <!-- En-tête -->
+        <header class="text-center mb-8">
+            <div class="text-6xl mb-4">🎄</div>
+
+            <h1 class="text-3xl md:text-4xl font-extrabold text-amber-100 tracking-wide">
+                L'atelier du Père Noël
+            </h1>
+
+            <p class="text-green-200 mt-3">
+                Préparons ensemble la magie de Noël !
+            </p>
+
+            <div class="flex items-center justify-center gap-3 mt-5 text-amber-300">
+                <span>✦</span>
+                <div class="w-24 h-px bg-amber-400"></div>
+                <span>❄</span>
+                <div class="w-24 h-px bg-amber-400"></div>
+                <span>✦</span>
+            </div>
+        </header>
+
+        <!-- Formulaire -->
+        <form id="formulaire"
+            class="bg-[#fffdf6] rounded-3xl p-6 md:p-10 shadow-2xl border border-amber-300/50">
+
+            <div class="text-center mb-8">
+                <span class="text-4xl">🎁</span>
+
+                <h2 class="text-2xl font-bold text-green-950 mt-3">
+                    Ma demande de cadeaux
+                </h2>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Remplis les informations pour préparer ta tournée.
+                </p>
+            </div>
+
+            <div class="h-px bg-amber-200 mb-8"></div>
+
+            <!-- Informations personnelles -->
+            <div class="mb-8">
+
+                <h3 class="text-lg font-bold text-green-900 mb-5">
+                    <span class="text-red-700 mr-2">01.</span>
+                    Informations personnelles
+                </h3>
+
+                <div class="mb-5">
+                    <label for="nom"
+                        class="block text-sm font-semibold text-gray-700 mb-2">
+                        Nom de la personne
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nom"
+                        name="nom"
+                        placeholder="Ex : Thomas Dupont"
+                        required
+                        class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 outline-none transition focus:border-red-600 focus:ring-4 focus:ring-red-100"
+                    >
+                </div>
+                <div id="message2"></div>
+                <div>
+                    <label for="email"
+                        class="block text-sm font-semibold text-gray-700 mb-2">
+                        Adresse e-mail
+                    </label>
+            
+                </div>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Ex : thomas@gmail.com"
+                        required
+                        class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 outline-none transition focus:border-red-600 focus:ring-4 focus:ring-red-100"
+                    >
+                </div>
+                <div id="message3"></div>
+            </div>
+
+            <div class="h-px bg-amber-200 mb-8"></div>
+
+            <!-- Choix des cadeaux -->
+            <div class="mb-8">
+
+                <h3 class="text-lg font-bold text-green-900 mb-2">
+                    <span class="text-red-700 mr-2">02.</span>
+                    Choisis tes cadeaux
+                </h3>
+
+                <p class="text-sm text-gray-500 mb-5">
+                    Tu peux sélectionner plusieurs cadeaux.
+                </p>
+                <div class="grid grid-cols-2 gap-3">
+
+                    <!-- Poupée -->
+                    <label class="group cursor-pointer">
+                        <input type="checkbox" name="cadeaux" value="Poupée" class="peer sr-only">
+
+                        <div class="border border-gray-200 bg-gray-50 rounded-2xl p-4 text-center transition duration-200 hover:border-red-400 hover:bg-red-50 peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:ring-2 peer-checked:ring-red-200">
+                            <div class="text-3xl mb-2">🧸</div>
+                            <span class="font-semibold text-gray-700 text-sm">Poupée</span>
+                            <div class="text-xs text-gray-400 mt-1">Sélectionner</div>
+                        </div>
+                    </label>
+
+                    <!-- Vélo -->
+                    <label class="group cursor-pointer">
+                        <input type="checkbox" name="cadeaux" value="Vélo" class="peer sr-only">
+
+                        <div class="border border-gray-200 bg-gray-50 rounded-2xl p-4 text-center transition duration-200 hover:border-red-400 hover:bg-red-50 peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:ring-2 peer-checked:ring-red-200">
+                            <div class="text-3xl mb-2">🚲</div>
+                            <span class="font-semibold text-gray-700 text-sm">Vélo</span>
+                            <div class="text-xs text-gray-400 mt-1">Sélectionner</div>
+                        </div>
+                    </label>
+
+                    <!-- Jeux de société -->
+                    <label class="group cursor-pointer">
+                        <input type="checkbox" name="cadeaux" value="Jeu de société" class="peer sr-only">
+
+                        <div class="border border-gray-200 bg-gray-50 rounded-2xl p-4 text-center transition duration-200 hover:border-red-400 hover:bg-red-50 peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:ring-2 peer-checked:ring-red-200">
+                            <div class="text-3xl mb-2">🎲</div>
+                            <span class="font-semibold text-gray-700 text-sm">Jeu de société</span>
+                            <div class="text-xs text-gray-400 mt-1">Sélectionner</div>
+                        </div>
+                    </label>
+
+                    <!-- Jeux vidéo -->
+                    <label class="group cursor-pointer">
+                        <input type="checkbox" name="cadeaux" value="Jeux vidéo" class="peer sr-only">
+
+                        <div class="border border-gray-200 bg-gray-50 rounded-2xl p-4 text-center transition duration-200 hover:border-red-400 hover:bg-red-50 peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:ring-2 peer-checked:ring-red-200">
+                            <div class="text-3xl mb-2">🎮</div>
+                            <span class="font-semibold text-gray-700 text-sm">Jeux vidéo</span>
+                            <div class="text-xs text-gray-400 mt-1">Sélectionner</div>
+                        </div>
+                    </label>
+
+                    <!-- Lego -->
+                    <label class="group cursor-pointer">
+                        <input type="checkbox" name="cadeaux" value="Lego" class="peer sr-only">
+
+                        <div class="border border-gray-200 bg-gray-50 rounded-2xl p-4 text-center transition duration-200 hover:border-red-400 hover:bg-red-50 peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:ring-2 peer-checked:ring-red-200">
+                            <div class="text-3xl mb-2">🧱</div>
+                            <span class="font-semibold text-gray-700 text-sm">Lego</span>
+                            <div class="text-xs text-gray-400 mt-1">Sélectionner</div>
+                        </div>
+                    </label>
+
+                    <!-- Playmobil -->
+                    <label class="group cursor-pointer">
+                        <input type="checkbox" name="cadeaux" value="Playmobil" class="peer sr-only">
+
+                        <div class="border border-gray-200 bg-gray-50 rounded-2xl p-4 text-center transition duration-200 hover:border-red-400 hover:bg-red-50 peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:ring-2 peer-checked:ring-red-200">
+                            <div class="text-3xl mb-2">🏰</div>
+                            <span class="font-semibold text-gray-700 text-sm">Playmobil</span>
+                            <div class="text-xs text-gray-400 mt-1">Sélectionner</div>
+                        </div>
+                    </label>
+
+                </div>
+            </div>
+             <button class="border-2 " id="annuler">annuler</button>
+            <div class="h-px bg-amber-200 mb-8"></div>
+
+            <!-- Récapitulatif -->
+            <div class="mb-8">
+
+                <h3 class="text-lg font-bold text-green-900 mb-3">
+                    <span class="text-red-700 mr-2">03.</span>
+                    Récapitulatif
+                </h3>
+
+                <div class="bg-green-50 border border-green-200 rounded-2xl p-5">
+                    <p class="font-semibold text-green-900 mb-2">
+                        🎁 Tes cadeaux sélectionnés
+                    </p>
+
+                    <div id="liste-cadeaux" class="text-sm text-green-800">
+                        Aucun cadeau sélectionné pour le moment.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boutons -->
+            <div class="space-y-3">
+
+                <button
+                    type="submit"
+                    class="w-full bg-linear-to-r from-red-700 to-red-600 hover:from-red-800 hover:to-red-700 text-white font-bold py-4 rounded-xl shadow-lg shadow-red-900/20 transition duration-200 hover:-translate-y-1">
+                    🎁 Envoyer ma demande
+                </button>
+
+                <button
+                    type="button"
+                    id="retour"
+                    class="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold py-3 rounded-xl transition">
+                    ← Retour
+                </button>
+
+            </div>
+
+            <p id="message" class="text-center text-sm font-semibold mt-5"></p>
+
+            <div class="text-center text-xs text-gray-400 mt-7">
+                ✨ Fait avec la magie de Noël ✨
+            </div>
+        
+        </form>
     <script type="module" src="/js/form.js"></script>
+<body class="min-h-screen flex flex-col">
+   <header class="relative border-b bg-primaire border-bordure">
+        <div class="w-full max-w-6xl mx-auto px-4 py-4 flex items-center justify-between md:px-6">
+        <a
+            href="./main.html"
+            class="font-titre text-xl font-bold tracking-tight
+            text-surface hover:text-secondaire transition-colors"
+        >
+            LaTournée
+        </a>
+
+        <details class="group md:hidden">
+            <summary
+                class="list-none [&::-webkit-details-marker]:hidden flex items-center gap-2 min-h-11 px-4 rounded-md border font-bold cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2
+                bg-secondaire border-bordure text-primaire focus-visible:outline-white">
+
+                <span aria-hidden="true" class="group-open:hidden">☰</span>
+                <span aria-hidden="true" class="hidden group-open:inline">✕</span>
+                Menu
+            </summary>
+
+            <nav
+                aria-label="Navigation mobile"
+                class="absolute right-4 top-full mt-2 w-64 z-10 border rounded-md shadow-md
+                bg-surface border-bordure"
+            >
+                <ul class="flex flex-col px-4 py-2 items-center gap-1 font-bold">
+                    <li class="w-full">
+                        <a
+                            href="./main.html"
+                            class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md text-texte hover:bg-secondaire hover:text-primaire transition-colors"
+                        >
+                            Le QG du Père Noël
+                        </a>
+                    </li>
+                    <li class="w-full">
+                        <a
+                            href="./list.html"
+                            class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md text-texte hover:bg-secondaire hover:text-primaire transition-colors"
+                        >
+                            Le catalogue des lutins
+                        </a>
+                    </li>
+                    <li class="w-full pt-1 pb-2">
+                        <a
+                            href="./form.html"
+                            aria-current="page"
+                            class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md bg-secondaire text-primaire"
+                        >
+                            Poster ma lettre
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </details>
+
+        <nav aria-label="Navigation principale" class="hidden md:block">
+            <ul class="flex items-center gap-6 text-sm font-bold">
+                <li>
+                    <a
+                        href="/html/main.html"
+                        class="inline-flex items-center min-h-11
+                        text-white hover:text-secondaire transition-colors">
+
+                        Le QG du Père Noël
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="/html/list.html"
+                        class="inline-flex items-center min-h-11
+                        text-white hover:text-secondaire transition-colors">
+
+                        Le catalogue des lutins
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="/html/form.html"
+                        aria-current="page"
+                        class="inline-flex items-center min-h-11
+                        text-secondaire border-b-2 border-secondaire transition-colors">
+
+                        Poster ma lettre
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+   </header>
+   <footer class="border-t px-4 py-6 md:px-6 mt-auto font-texte bg-primaire border-bordure">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-center sm:text-left">
+        <p class="text-secondaire">&copy; 2026 LaTournée — Tous droits réservés</p>
+
+        <ul class="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 font-medium">
+            <li>
+                <a href="/html/main.html" class="text-surface hover:text-secondaire transition-colors">
+
+                    Le QG du Père Noël</a>
+            </li>
+            <li>
+                <a href="/html/list.html" class="text-surface hover:text-secondaire transition-colors">
+
+                    Le catalogue des lutins</a>
+            </li>
+            <li>
+                <a href="/html/form.html"
+                aria-current="page"
+                class="text-surface hover:text-secondaire transition-colors">
+
+                    Poster ma lettre</a>
+            </li>
+        </ul>
+    </div>
+</footer>
 </body>
 </html>
+
