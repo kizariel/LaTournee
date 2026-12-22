@@ -1,7 +1,7 @@
 import { registre } from "./registreEnfants.js";
 
 // recuperation de l'id selectionné en page 1
-const idEnfantPage1 = 1;
+const idEnfantPage1 = Number(localStorage.getItem("idEnfant"));
 let compteur = 0;
 
 // ========VARIABLES======
@@ -14,7 +14,7 @@ const pourcentageSagesse = document.querySelector("#pourcentage-sagesse");
 const barreSagesse = document.querySelector("#barre-sagesse");
 const photoEnfant = document.querySelector("#photo");
 const recapSelection = document.querySelector("#recap-selection");
-const lienContinuer = document.querySelector('a[href="/form.html"]');
+const lienContinuer = document.querySelector('a[href="/html/form.html"]');
 
 
 // FONCTIONS
@@ -44,6 +44,11 @@ function majCarte(carte, sagesse) {
 }
 
 function afficher() {
+  if (!idEnfantPage1) {
+    window.location.href = "/html/main.html";
+    return;
+  }
+
   registre.forEach((objet) => {
     if (objet.id === idEnfantPage1) {
       nomEnfant.textContent = `${objet.prenom} ${objet.nom}`;
