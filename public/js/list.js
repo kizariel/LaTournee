@@ -14,7 +14,7 @@ const pourcentageSagesse = document.querySelector("#pourcentage-sagesse");
 const barreSagesse = document.querySelector("#barre-sagesse");
 const photoEnfant = document.querySelector("#photo");
 const recapSelection = document.querySelector("#recap-selection");
-const lienContinuer = document.querySelector('a[href="/html/form.html"]');
+const lienContinuer = document.querySelector("#continuer");
 
 
 // FONCTIONS
@@ -102,3 +102,5 @@ lienContinuer.addEventListener("click", () => {
 // TEST
 
 afficher();
+
+
