@@ -1,161 +1,252 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/css/style.css">
-</head>
-<body class="min-h-screen flex flex-col">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LaTournée – Le QG du Père Noël</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="min-h-screen flex flex-col">
     <script type="module" src="/js/main.js"></script>
-   <header class="relative border-b bg-primaire border-bordure">
-        <div class="w-full max-w-6xl mx-auto px-4 py-4 flex items-center justify-between md:px-6">
+    <header class="relative border-b bg-primaire border-bordure">
+      <div
+        class="w-full max-w-6xl mx-auto px-4 py-4 flex items-center justify-between md:px-6"
+      >
         <a
-            href="/html/main.html"
-            class="font-titre text-xl font-bold tracking-tight
-            text-surface hover:text-secondaire transition-colors"
+          href="/html/main.html"
+          class="font-titre text-xl font-bold tracking-tight text-surface hover:text-secondaire transition-colors"
         >
-            LaTournée
+          LaTournée
         </a>
 
         <details class="group md:hidden">
-            <summary
-                class="list-none [&::-webkit-details-marker]:hidden flex items-center gap-2 min-h-11 px-4 rounded-md border font-bold cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2
-                bg-secondaire border-bordure text-primaire focus-visible:outline-white">
+          <summary
+            class="list-none [&::-webkit-details-marker]:hidden flex items-center gap-2 min-h-11 px-4 rounded-md border font-bold cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-secondaire border-bordure text-primaire focus-visible:outline-white"
+          >
+            <span aria-hidden="true" class="group-open:hidden">☰</span>
+            <span aria-hidden="true" class="hidden group-open:inline">✕</span>
+            Menu
+          </summary>
 
-                <span aria-hidden="true" class="group-open:hidden">☰</span>
-                <span aria-hidden="true" class="hidden group-open:inline">✕</span>
-                Menu
-            </summary>
-
-            <nav
-                aria-label="Navigation mobile"
-                class="absolute right-4 top-full mt-2 w-64 z-10 border rounded-md shadow-md
-                bg-surface border-bordure"
-            >
-                <ul class="flex flex-col px-4 py-2 items-center gap-1 font-bold">
-                    <li class="w-full">
-                        <a
-                            href="/html/main.html"
-                            aria-current="page"
-                            class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md bg-secondaire text-primaire transition-colors"
-                        >
-                            Le QG du Père Noël
-                        </a>
-                    </li>
-                    <li class="w-full">
-                        <a
-                            href="/html/list.html"
-                            class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md text-texte hover:bg-secondaire hover:text-primaire transition-colors"
-                        >
-                            Le catalogue des lutins
-                        </a>
-                    </li>
-                    <li class="w-full pt-1 pb-2">
-                        <a
-                            href="/html/form.html"
-                            class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md text-texte hover:bg-secondaire hover:text-primaire transition-colors"
-                        >
-                            Poster ma lettre
-                        </a>
-                    </li>
-                </ul>
-            </nav>
+          <nav
+            aria-label="Navigation mobile"
+            class="absolute right-4 top-full mt-2 w-64 z-10 border rounded-md shadow-md bg-surface border-bordure"
+          >
+            <ul class="flex flex-col px-4 py-2 items-center gap-1 font-bold">
+              <li class="w-full">
+                <a
+                  href="/html/main.html"
+                  aria-current="page"
+                  class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md bg-secondaire text-primaire transition-colors"
+                >
+                  Le QG du Père Noël
+                </a>
+              </li>
+              <li class="w-full">
+                <a
+                  href="/html/list.html"
+                  class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md text-texte hover:bg-secondaire hover:text-primaire transition-colors"
+                >
+                  Le catalogue des lutins
+                </a>
+              </li>
+              <li class="w-full pt-1 pb-2">
+                <a
+                  href="/html/form.html"
+                  class="py-3 px-4 min-h-11 flex items-center justify-center rounded-md text-texte hover:bg-secondaire hover:text-primaire transition-colors"
+                >
+                  Poster ma lettre
+                </a>
+              </li>
+            </ul>
+          </nav>
         </details>
 
         <nav aria-label="Navigation principale" class="hidden md:block">
-            <ul class="flex items-center gap-6 text-sm font-bold">
-                <li>
-                    <a
-                        href="/html/main.html"
-                        aria-current="page"
-                        class="inline-flex items-center min-h-11
-                        text-secondaire border-b-2 border-secondaire transition-colors">
-
-                        Le QG du Père Noël
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="/html/list.html"
-                        class="inline-flex items-center min-h-11
-                        text-white hover:text-secondaire transition-colors">
-
-                        Le catalogue des lutins
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="/html/form.html"
-                        class="inline-flex items-center min-h-11
-                        text-white hover:text-secondaire transition-colors">
-
-                        Poster ma lettre
-                    </a>
-                </li>
-            </ul>
+          <ul class="flex items-center gap-6 text-sm font-bold">
+            <li>
+              <a
+                href="/html/main.html"
+                aria-current="page"
+                class="inline-flex items-center min-h-11 text-secondaire border-b-2 border-secondaire transition-colors"
+              >
+                Le QG du Père Noël
+              </a>
+            </li>
+            <li>
+              <a
+                href="/html/list.html"
+                class="inline-flex items-center min-h-11 text-white hover:text-secondaire transition-colors"
+              >
+                Le catalogue des lutins
+              </a>
+            </li>
+            <li>
+              <a
+                href="/html/form.html"
+                class="inline-flex items-center min-h-11 text-white hover:text-secondaire transition-colors"
+              >
+                Poster ma lettre
+              </a>
+            </li>
+          </ul>
         </nav>
-    </div>
-   </header>
+      </div>
+    </header>
 
+    <main class="flex-1 bg-fond text-texte font-texte px-4 py-8">
+      <div class="max-w-5xl mx-auto flex flex-col gap-6">
+        <!-- 1. Titre et présentation -->
+        <div class="text-center">
+          <h1 class="font-titre text-3xl md:text-4xl font-bold text-primaire">
+            Le QG du Père Noël
+          </h1>
+          <p class="mt-3 text-lg">
+            Parents, préparez ici la liste de cadeaux de votre enfant et
+            envoyez-la au Père Noël.
+          </p>
+        </div>
 
-
-
-
-   <main class="flex-1 bg-fond text-texte font-texte px-4 py-8">
-    <section class="max-w-xl mx-auto bg-surface border border-bordure rounded-xl p-6">
-        <h1 class="font-titre text-3xl text-primaire">Chercher un enfant</h1>
-        <p class="mt-2 text-texte-secondaire">Tape un prénom ou un nom, choisis l’enfant, puis valide.</p>
-
-        <label for="recherche-enfant" class="block mt-6 font-bold">Enfant</label>
-        <input
-            id="recherche-enfant"
-            type="search"
-            class="mt-2 w-full rounded-md border border-bordure bg-fond px-3 py-2"
-            placeholder="Ex : Emma"
+        <!-- 2. Comment ça marche -->
+        <section
+          aria-labelledby="titre-etapes"
+          class="bg-surface border border-bordure rounded-xl p-6"
         >
+          <h2
+            id="titre-etapes"
+            class="font-titre text-xl font-bold text-primaire"
+          >
+            Comment ça marche ?
+          </h2>
+          <ol class="mt-3 list-decimal pl-5 flex flex-col gap-2">
+            <li>Cherchez le prénom de votre enfant, puis validez.</li>
+            <li>
+              Choisissez ses cadeaux. Les choix proposés dépendent de sa
+              sagesse.
+            </li>
+            <li>Vérifiez la liste, puis postez la lettre.</li>
+          </ol>
+        </section>
 
-        <ul id="resultats-enfants" class="mt-4 flex flex-col gap-2"></ul>
-        <p id="message-recherche" class="mt-3 text-erreur"></p>
-
-        <button
-            id="valider-enfant"
-            type="button"
-            class="mt-6 rounded-md bg-primaire px-4 py-2 text-white"
+        <!-- 3. État de la tournée (rempli par main.js) -->
+        <p
+          role="status"
+          class="bg-secondaire border border-bordure rounded-md px-4 py-4 text-center font-bold"
         >
-            Valider
-        </button>
-    </section>
-</main>
+          État de la tournée : <span id="etat-tournee">chargement…</span>
+        </p>
 
+        <div class="grid gap-6 md:grid-cols-2 items-start">
+          <!-- 4. Recherche -->
+          <section class="bg-surface border border-bordure rounded-xl p-6">
+            <h2 class="font-titre text-2xl font-bold text-primaire">
+              Commencez ici : chercher un enfant
+            </h2>
+            <p class="mt-2 text-texte-secondaire">
+              Tapez un prénom ou un nom, choisissez l’enfant, puis validez.
+            </p>
 
+            <label for="recherche-enfant" class="block mt-6 font-bold"
+              >Enfant</label
+            >
+            <input
+              id="recherche-enfant"
+              type="search"
+              placeholder="Ex : Emma"
+              class="mt-2 w-full rounded-md border border-bordure bg-fond px-3 py-2"
+            />
 
+            <ul id="resultats-enfants" class="mt-4 flex flex-col gap-2"></ul>
+            <p id="message-recherche" role="alert" class="mt-3 text-erreur"></p>
 
+            <button
+              id="valider-enfant"
+              type="button"
+              class="mt-4 w-full min-h-11 rounded-md bg-primaire hover:bg-primaire-fonce px-4 py-2 font-bold text-white cursor-pointer"
+            >
+              Valider
+            </button>
+          </section>
 
+          <!-- 5. Infos pratiques -->
+          <section class="bg-surface border border-bordure rounded-xl p-6">
+            <h2 class="font-titre text-2xl font-bold text-primaire">
+              ⏰ Horaires et contacts
+            </h2>
 
+            <p class="mt-4 bg-secondaire rounded-md p-4">
+              <strong>⚠️ Parents :</strong> passage prévu entre 20h00 et 05h00.
+              Couchez les enfants avant 20h30.
+            </p>
 
+            <ul class="mt-4 flex flex-col gap-2">
+              <li>📅 <strong>Date :</strong> nuit du 24 au 25 décembre</li>
+              <li>
+                🦌 <strong>Équipage :</strong> traîneau officiel et 9 rennes
+              </li>
+              <li>
+                📍 <strong>Suivi en direct : </strong
+                ><a
+                  href="https://www.youtube.com/watch?v=r-IWc8jwsmw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-primaire underline hover:text-primaire-fonce"
+                >
+                  Caméras en direct du Pôle Nord !
+                </a>
+              </li>
+            </ul>
 
-   <footer class="border-t px-4 py-6 md:px-6 mt-auto font-texte bg-primaire border-bordure">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-center sm:text-left">
-        <p class="text-secondaire">&copy; 2026 LaTournée — Tous droits réservés</p>
+            <h3 class="mt-6 font-bold">📞 Contacts des lutins</h3>
+            <ul class="mt-2 flex flex-col gap-2">
+              <li>Ligne parents : 36 65 65 65 </li>
+              <li>E-mail : contact@latournee-noel.fr</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
 
-        <ul class="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 font-medium">
-            <li>
-                <a href="/html/main.html" aria-current="page" class="text-surface hover:text-secondaire transition-colors">
+    <footer
+      class="border-t px-4 py-6 md:px-6 mt-auto font-texte bg-primaire border-bordure"
+    >
+      <div
+        class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-center sm:text-left"
+      >
+        <p class="text-secondaire">
+          &copy; 2026 LaTournée — Tous droits réservés
+        </p>
 
-                    Le QG du Père Noël</a>
-            </li>
-            <li>
-                <a href="/html/list.html" class="text-surface hover:text-secondaire transition-colors">
-
-                    Le catalogue des lutins</a>
-            </li>
-            <li>
-                <a href="/html/form.html" class="text-surface hover:text-secondaire transition-colors">
-
-                    Poster ma lettre</a>
-            </li>
+        <ul
+          class="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 font-medium"
+        >
+          <li>
+            <a
+              href="/html/main.html"
+              aria-current="page"
+              class="text-surface hover:text-secondaire transition-colors"
+            >
+              Le QG du Père Noël</a
+            >
+          </li>
+          <li>
+            <a
+              href="/html/list.html"
+              class="text-surface hover:text-secondaire transition-colors"
+            >
+              Le catalogue des lutins</a
+            >
+          </li>
+          <li>
+            <a
+              href="/html/form.html"
+              class="text-surface hover:text-secondaire transition-colors"
+            >
+              Poster ma lettre</a
+            >
+          </li>
         </ul>
-    </div>
-</footer>
-</body>
+      </div>
+    </footer>
+  </body>
 </html>
